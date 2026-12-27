@@ -1,5 +1,5 @@
 
-# MySQL Project 2 – SQL Joins & Data Analysis
+#Analyzing E -Learning Platform Purchases using MySQLREADME.md – SQL Joins & Data Analysis
 
 A practical SQL project demonstrating different types of JOIN operations in MySQL to retrieve and analyze data from a Learner Management and Course Purchase database.
 
